@@ -5,7 +5,7 @@
 
 # Hi 👋, I'm Shubham Patel (Tech Indro)
 
- ### AI Enthusiast | Space Tech 🚀 | Robotics 🤖 | Entrepreneurship 🎓
+ ### AI Researcher & Lead Engineer | Multimodal AI • Robotics • Embedded Systems • Space Tech
 
 --- 
 ## 🤖 Live AI Assistant Chatbot
