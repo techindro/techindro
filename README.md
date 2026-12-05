@@ -3,7 +3,7 @@
 </div>
 
 
-# Hi 👋, I'm Shubham Patel (Tech Indro)
+# Hi 👋, I'm Shubham Patel — Lead Engineer at Tech Indro
 
  ### AI Researcher & Lead Engineer | Multimodal AI • Robotics • Embedded Systems • Space Tech
 
