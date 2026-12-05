@@ -5,7 +5,7 @@
 
 # Hi 👋, I'm Shubham Patel — Lead Engineer at Tech Indro
 
- ### AI Researcher | Multimodal AI | Robotics | Embedded Systems | Space Tech
+ ### AI Researcher | Multimodal AI | Robotics | Embedded Systems | Space Tech 🚀
 
 --- 
 ## 🤖 Live AI Assistant Chatbot
